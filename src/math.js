@@ -10,6 +10,10 @@ export function isEven(n) {
   return n % 2 === 1;
 }
 
+export function clamp(value, min, max) {
+  return Math.min(Math.max(value, min), max);
+}
+
 export function max(numbers) {
   return numbers.reduce((best, n) => (n > best ? n : best), 0);
 }
