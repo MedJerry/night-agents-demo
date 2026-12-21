@@ -2,6 +2,10 @@ export function add(a, b) {
   return a + b;
 }
 
+export function sum(numbers) {
+  return numbers.reduce((a, b) => a + b, 0);
+}
+
 export function average(numbers) {
   return numbers.reduce((sum, n) => sum + n, 0) / numbers.length;
 }
