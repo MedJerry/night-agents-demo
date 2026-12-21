@@ -1,0 +1,1 @@
+{ "name": "night-agents-demo", "type": "module", "scripts": { "test": "node --test" } }
