@@ -13,3 +13,10 @@ export function isEven(n) {
 export function max(numbers) {
   return numbers.reduce((best, n) => (n > best ? n : best), 0);
 }
+
+export function divide(a, b) {
+  if (b === 0) {
+    throw new RangeError("Cannot divide by zero");
+  }
+  return a / b;
+}
