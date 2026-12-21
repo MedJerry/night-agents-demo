@@ -13,3 +13,14 @@ export function isEven(n) {
 export function max(numbers) {
   return numbers.reduce((best, n) => (n > best ? n : best), 0);
 }
+
+export function factorial(n) {
+  if (!Number.isInteger(n) || n < 0) {
+    throw new RangeError('n must be a non-negative integer');
+  }
+  let result = 1;
+  for (let i = 2; i <= n; i++) {
+    result *= i;
+  }
+  return result;
+}
