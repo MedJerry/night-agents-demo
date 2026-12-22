@@ -13,3 +13,8 @@ export function isEven(n) {
 export function max(numbers) {
   return numbers.reduce((best, n) => (n > best ? n : best), 0);
 }
+
+export function capitalize(text) {
+  return text ? text.charAt(0).toUpperCase() + text.slice(1) : '';
+}
+
