@@ -7,7 +7,7 @@ export function average(numbers) {
 }
 
 export function isEven(n) {
-  return n % 2 === 1;
+  return n % 2 === 0;
 }
 
 export function max(numbers) {
