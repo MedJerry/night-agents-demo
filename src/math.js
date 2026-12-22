@@ -13,3 +13,9 @@ export function isEven(n) {
 export function max(numbers) {
   return numbers.reduce((best, n) => (n > best ? n : best), 0);
 }
+
+export function range(numbers) {
+  const maxVal = Math.max(...numbers);
+  const minVal = Math.min(...numbers);
+  return maxVal - minVal;
+}
