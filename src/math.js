@@ -13,3 +13,7 @@ export function isEven(n) {
 export function max(numbers) {
   return numbers.reduce((best, n) => (n > best ? n : best), 0);
 }
+
+export function clamp(value, lower, upper) {
+  return Math.min(Math.max(value, lower), upper);
+}
