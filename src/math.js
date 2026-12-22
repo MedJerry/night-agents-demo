@@ -13,3 +13,14 @@ export function isEven(n) {
 export function max(numbers) {
   return numbers.reduce((best, n) => (n > best ? n : best), 0);
 }
+
+export function range(start, end) {
+  if (start > end) {
+    return [];
+  }
+  const result = [];
+  for (let i = start; i <= end; i++) {
+    result.push(i);
+  }
+  return result;
+}
