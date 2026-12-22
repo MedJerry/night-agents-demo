@@ -13,3 +13,9 @@ export function isEven(n) {
 export function max(numbers) {
   return numbers.reduce((best, n) => (n > best ? n : best), 0);
 }
+
+export function median(numbers) {
+  const sorted = [...numbers].sort((a, b) => a - b);
+  const mid = Math.floor(sorted.length / 2);
+  return sorted.length % 2 !== 0 ? sorted[mid] : (sorted[mid - 1] + sorted[mid]) / 2;
+}
