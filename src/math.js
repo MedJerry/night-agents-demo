@@ -13,3 +13,13 @@ export function isEven(n) {
 export function max(numbers) {
   return numbers.reduce((best, n) => (n > best ? n : best), 0);
 }
+
+export function isPrime(n) {
+  if (n <= 1 || !Number.isInteger(n)) {
+    return false;
+  }
+  for (let i = 2; i <= Math.sqrt(n); i++) {
+    if (n % i === 0) return false;
+  }
+  return true;
+}
