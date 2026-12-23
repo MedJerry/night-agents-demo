@@ -11,5 +11,5 @@ export function isEven(n) {
 }
 
 export function max(numbers) {
-  return numbers.reduce((best, n) => (n > best ? n : best), 0);
+  return numbers.reduce((best, n) => (n > best ? n : best), numbers[0]);
 }
